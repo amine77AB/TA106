@@ -1,0 +1,54 @@
+
+<!-- Diapositive 6: Sources Alimentaires -->
+<section class="animated-slide">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAACWCAYAAADkW3+LAAAA..." class="logo">
+<h2>Sources Alimentaires</h2>
+<ul>
+<li>Huiles végétales : olive, colza, tournesol.</li>
+<li>Poissons gras : saumon, maquereau.</li>
+<li>Noix et graines : amandes, noix de cajou.</li>
+<li>Produits laitiers et viandes.</li>
+</ul>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAXkAAACeCAYAAAD7..." class="lipid-img">
+</section>
+
+<!-- Diapositive 7: Importance pour la Santé -->
+<section class="animated-slide">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAACWCAYAAADkW3+LAAAA..." class="logo">
+<h2>Importance pour la Santé</h2>
+<ul>
+<li>Maintien des fonctions cellulaires.</li>
+<li>Production d’énergie et régulation hormonale.</li>
+<li>Soutien du système nerveux et du cerveau.</li>
+<li>Prévention des maladies cardiovasculaires et métaboliques.</li>
+</ul>
+</section>
+
+<!-- Diapositive 8: Conclusion -->
+<section class="animated-slide">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAACWCAYAAADkW3+LAAAA..." class="logo">
+<h2>Conclusion</h2>
+<p>Les lipides sont essentiels à la vie et au bon fonctionnement cellulaire. Une bonne compréhension de leur structure et fonction est cruciale en biochimie et en nutrition.</p>
+<p>Merci de votre attention !</p>
+</section>
+
+    </div>
+</div>
+
+<script>
+/* Navigation simple avec flèches gauche/droite */
+document.addEventListener('DOMContentLoaded', function() {
+    var slides = document.querySelectorAll('.slides section');
+    var current = 0;
+    function showSlide(index){
+        slides.forEach((s,i)=> s.style.display=i===index?'block':'none');
+    }
+    showSlide(current);
+    document.addEventListener('keydown', function(e){
+        if(e.key==='ArrowRight'){ current=Math.min(current+1,slides.length-1); showSlide(current);}
+        if(e.key==='ArrowLeft'){ current=Math.max(current-1,0); showSlide(current);}
+    });
+});
+</script>
+</body>
+</html>
